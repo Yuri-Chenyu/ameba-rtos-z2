@@ -37,7 +37,7 @@ ln -s "$CHIP_SRC" "$CHIP_LINK"
 # --- 2: Clone Ameba Matter repo if not present ---
 if [ ! -d "$MATTER_DIR" ]; then
   echo "Cloning Matter repository..."
-  git clone https://github.com/Ameba-AIoT/ameba-rtos-matter.git "$MATTER_DIR"
+  git clone https://github.com/Yuri-Chenyu/ameba-rtos-matter.git "$MATTER_DIR"
 fi
 
 # --- 3: Run matter version selection script ---
@@ -63,7 +63,7 @@ else
   echo "Matter repo seems broken. Re-cloning..."
   cd - > /dev/null || exit 1
   rm -rf "$MATTER_DIR"
-  git clone -b "$MATTER_BRANCH" https://github.com/Ameba-AIoT/ameba-rtos-matter.git "$MATTER_DIR"
+  git clone -b "$MATTER_BRANCH" https://github.com/Yuri-Chenyu/ameba-rtos-matter.git "$MATTER_DIR"
 fi
 
 cd - > /dev/null || exit 1
